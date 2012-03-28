@@ -46,7 +46,7 @@ dsm compatability | x | | | x
 
 From the examples in ``Distance``
 
-  library(Distance)
+```library(Distance)
   # Golf tee data
   data(book.tee.data)
   # just take the data from observer 1
@@ -57,7 +57,7 @@ From the examples in ``Distance``
   # usual R functions
   summary(ds.model)
   plot(ds.model)
-
+```
 
 ## References
 
