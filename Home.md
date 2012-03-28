@@ -38,7 +38,7 @@ abundance estimation | x | x | x | x
 density estimation | x | x | x | x
 double observer |  | x | x | x
 user-defined likelihood functions | | x | | 
-dsm compatability | x | | | x
+[``dsm``](http://github.com/dill/dsm) compatability | x | | | x
 
 
 
@@ -46,7 +46,8 @@ dsm compatability | x | | | x
 
 From the examples in ``Distance``
 
-```library(Distance)
+```
+  library(Distance)
   # Golf tee data
   data(book.tee.data)
   # just take the data from observer 1
