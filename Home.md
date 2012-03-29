@@ -32,7 +32,7 @@ all possible model selection | x |
 individual level covariates | x |  | | x 
 transect level covariates | x |  | x | x
 monotonicity constraints | x |  | | x
-objects are in clusters (group data) | | x | x | x
+objects in clusters (group data) | x | x | x | x
 left truncation | x  | x | | x
 abundance estimation | x | x | x | x
 density estimation | x | x | x | x
