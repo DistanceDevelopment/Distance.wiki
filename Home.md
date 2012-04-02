@@ -36,7 +36,6 @@ objects in clusters (group data) | x | x | x | x
 left truncation | x  | x | | x
 abundance estimation | x | x | x | x
 density estimation | x | x | x | x
-double observer |  | x | x | x
 user-defined likelihood functions | | x | | 
 [``dsm``](http://github.com/dill/dsm) compatability | x | | | x
 
