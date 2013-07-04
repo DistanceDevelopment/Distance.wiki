@@ -1,5 +1,3 @@
-## Feature comparison
-
 There are several packages available for analysis of distance sampling data:
 
  * `Distance` - this package! An easy interface to `mrds`.
