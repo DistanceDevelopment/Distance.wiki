@@ -74,10 +74,7 @@ Sometimes this kind of issue is caused by values of the covariate being very big
     dat$size.scaled <- dat$scale/sd(dat$scale)
     ds.model <- ds(dat, truncation = 300, formula = ~size.scaled, adjustment=NULL)
 
-It is important to note that one needs to use the original covariate (`size`) when computing Horvitz-Thompson estimates of population size if the group size is used in that estimate.
-
-i.e. use $\sum_{i=1}^N \frac{s_i}{p(z_i)}$ where $z_i$ is the scaled size and $s_i$ is the unscaled size.
-
+It is important to note that one needs to use the original covariate (`size`) when computing Horvitz-Thompson estimates of population size if the group size is used in that estimate. i.e. use the unscaled size in the numerator of the estimator.
 
 
 ## Initial values
@@ -96,7 +93,7 @@ One of the options that can be harnessed is using bounds for the parameters. The
 
 An equivalent call is shown below, using the `upperbounds` argument to specify a maximum for the parameter assocaited with the size coefficient is given below.
 
-    mrds.model <- ddf(dsmodel = ~mcds(key = "hn", formula = ~size), method = "ds", meta.data = list(width = 300),control=list(upperbounds=c(Inf,0.3)))
+    mrds.model <- ddf(dsmodel = ~mcds(key = "hn", formula = ~size), method = "ds", meta.data = list(width = 300), control=list(upperbounds=c(Inf,0.3)))
 
 Here we set the first parameter upper bound to be `Inf` since we are not worried about its value, and the second upper bound (for the size coefficient) to be 0.3.
 
