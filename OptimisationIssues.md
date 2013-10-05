@@ -19,7 +19,7 @@ When fitting a relatively simple detection function model, one might end up with
     Error in ds(dat, truncation = 300, formula = ~size,  :
       No models could be fitted.
 
-    From this it is unclear exactly what has gone wrong.
+From this it is unclear exactly what has gone wrong.
 
 Using the argument `debug.level=3` gives details of the optimisation procedure, so one can investigate what is going on:
 
