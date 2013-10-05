@@ -1,6 +1,6 @@
 # Optimisation issues
 
-Occasionally when fitting a model using `ds` one can run into optimisation issues. The aim of this page is to give some informal guidance on how to dead with such issues. This is should not be considered a substitute for proper knowledge of how optimisation works! In general such problems can be quite complex so these "quick fixes" may not work. If you come up against problems that are not fixed by these tips, or you feel the results are dubious please go ahead and contact me.
+Occasionally when fitting a model using `ds` one can run into optimisation issues. The aim of this page is to give some informal guidance on how to deal with such issues. This is should not be considered a substitute for proper knowledge of how optimisation works! In general such problems can be quite complex so these "quick fixes" may not work. If you come up against problems that are not fixed by these tips, or you feel the results are dubious please go ahead and contact me.
 
 I will outline three ways of dealing with optimisation issues below. Before doing that, a brief indication of how to tell when things go wrong...
 
