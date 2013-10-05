@@ -6,10 +6,11 @@ The most feature-complete distance sampling analysis package (``mrds``) is not v
 
 ## Other pages in this wiki
 
- * [Feature comparison](wiki/FeatureComparison) between `Distance` and other packages.
- * [One-sided transects](wiki/OneSidedTransects) - how to deal with them in `Distance`.
- * [Using `dht` for abundance estimation](wiki/dht) inside and outside the `ds` function.
- * [Distance sampling resources](wiki/resources) - where else to find information 
+ * [Feature comparison](wiki/Feature-Comparison) between `Distance` and other packages.
+ * [Distance sampling resources](wiki/resources) - where else to find information.
+ * [Optimisation Issues](wiki/OptimisationIssues) - tips on how to deal with optimisation issues in `Distance`.
+ * COMING SOON: [One-sided transects](wiki/OneSidedTransects) - how to deal with them in `Distance`.
+ * COMING SOON: [Using `dht` for abundance estimation](wiki/dht) inside and outside the `ds` function.
 
 
 ## Example analysis
