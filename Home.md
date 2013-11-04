@@ -39,7 +39,7 @@ From the examples in ``Distance``
 
 ## Coming soon
 
-The aim is for `Distance` to include most of the functionality of `mrds`. If there is a particular feature that you would like to see please use the *Issues* tab at the top of the page. 
+The aim is for `Distance` to include most of the functionality of `mrds`. If there is a particular feature that you would like to see please log it as an (Issue)[(https://github.com/dill/Distance/issues)].
 
 
 
@@ -50,4 +50,3 @@ Buckland, S.T., Anderson, D.R., Burnham, K.P., Laake, J.L., Borchers, D.L., and 
 Buckland, S.T., Anderson, D.R., Burnham, K.P., Laake, J.L., Borchers, D.L., and Thomas, L. (2004). Advanced Distance Sampling. Oxford University Press. Oxford, UK.
 
 Royle, J.A., Dawson, D.K, and Bates, S. Modeling Abundance Effects in Distance Sampling (2004). Ecology 85(6) pp. 1591-1597
-
