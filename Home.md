@@ -4,6 +4,12 @@
 
 The most feature-complete distance sampling analysis package (``mrds``) is not very user friendly. ``Distance`` provides a simple interface to the functionality of ``mrds``. ``Distance`` is a wrapper around ``mrds``, so eventually it is hoped that all of the features of ``mrds`` will be incorporated.
 
+
+## Problems?
+
+For advice about distance sampling analyses and survey methodology in general, try [the distance sampling e-mail list](https://www.jiscmail.ac.uk/cgi-bin/webadmin?A0=DISTANCE-SAMPLING). If you think you've found a bug in `Distance`, [you can report it on github](https://github.com/dill/Distance/issues).
+
+
 ## Other pages in this wiki
 
  * [Feature comparison](wiki/Feature-Comparison) between `Distance` and other packages.
