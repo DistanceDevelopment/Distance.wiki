@@ -39,7 +39,7 @@ From the examples in ``Distance``
 
 ## Coming soon
 
-The aim is for `Distance` to include most of the functionality of `mrds`. If there is a particular feature that you would like to see please log it as an (Issue)[(https://github.com/dill/Distance/issues)].
+The aim is for `Distance` to include most of the functionality of `mrds`. If there is a particular feature that you would like to see please log it as an [Issue](https://github.com/dill/Distance/issues).
 
 
 
