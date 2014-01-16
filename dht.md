@@ -96,7 +96,7 @@ For this survey we would set up the tables as follows:
                              Region.Label  = rep(1,3),
                              Sample.Label  = rep(2,3))
 
-Assuming that (say) `Area` is in km^2 and `Effort` and `distance` are in km (distances areas reported here are eyeballed and not the true values!).
+Assuming that (say) `Area` is in km<sup>2</sup> and `Effort` and `distance` are in km (distances areas reported here are eyeballed and not the true values!).
 
 ## References
 
