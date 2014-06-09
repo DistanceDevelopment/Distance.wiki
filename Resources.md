@@ -14,6 +14,6 @@ Here is a(n incomplete) list of distance sampling resources.
 
 ## Software
  * [dsm](https://github.com/dill/dsm) - spatially-explicit distance sampling (*density surface modelling*).
- * [mrds](https://github.com/jlaake) - mark-recapture distance sampling; what `Distance` is based on but a bit less user friendly.
+ * [mrds](https://github.com/DistanceDevelopment/mrds) - mark-recapture distance sampling; what `Distance` is based on but a bit less user friendly.
 
 
