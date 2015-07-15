@@ -7,7 +7,7 @@ The most feature-complete distance sampling analysis package (``mrds``) is not v
 
 ## Problems?
 
-For advice about distance sampling analyses and survey methodology in general, try [the distance sampling e-mail list](https://www.jiscmail.ac.uk/cgi-bin/webadmin?A0=DISTANCE-SAMPLING). If you think you've found a bug in `Distance`, [you can report it on github](https://github.com/dill/Distance/issues).
+For advice about distance sampling analyses and survey methodology in general, try [the distance sampling e-mail list](https://groups.google.com/forum/#!forum/distance-sampling). If you think you've found a bug in `Distance`, [you can report it on github](https://github.com/DistanceDevelopment/Distance/issues).
 
 
 ## Other pages in this wiki
