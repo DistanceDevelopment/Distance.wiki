@@ -2,7 +2,7 @@ There are several packages available for analysis of distance sampling data:
 
  * `Distance` - this package! An easy interface to `mrds`.
  * [`mrds`](https://github.com/jlaake/mrds) - the package incorporated into the Windows application Distance (since it supports many features, the syntax can be rather tricky for beginners).
- * [`unmarked`](https://sites.google.com/site/unmarkedinfo/) - uses the heirarchical modelling approach of Royale et al (2004).
+ * [`unmarked`](https://sites.google.com/site/unmarkedinfo/) - uses the heirarchical modelling approach of Royle et al (2004).
  * [`Rdistance`](http://cran.r-project.org/web/packages/Rdistance/index.html) - can be used to perform CDS analyses.
 
 This table provides a feature comparison of the packages:
@@ -30,3 +30,6 @@ abundance estimation | x | x | x | x
 density estimation | x | x | x | x
 user-defined likelihood functions | | x | | 
 [`dsm`](http://github.com/dill/dsm) compatability | x | | | x
+
+
+
