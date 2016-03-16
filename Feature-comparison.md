@@ -2,7 +2,7 @@ There are several packages available for analysis of distance sampling data:
 
  * `Distance` - this package! An easy interface to `mrds`.
  * [`mrds`](https://github.com/jlaake/mrds) - the package incorporated into the Windows application Distance (since it supports many features, the syntax can be rather tricky for beginners).
- * [`unmarked`](https://sites.google.com/site/unmarkedinfo/) - uses the heirarchical modelling approach of Royle et al (2004).
+ * [`unmarked`](https://sites.google.com/site/unmarkedinfo/) - uses the hierarchical modelling approach of Royle et al (2004).
  * [`Rdistance`](http://cran.r-project.org/web/packages/Rdistance/index.html) - can be used to perform CDS analyses.
 
 This table provides a feature comparison of the packages:
@@ -10,13 +10,13 @@ This table provides a feature comparison of the packages:
 Feature    |  `Distance` | `Rdistance` | `unmarked` | `mrds`
 -------: | --------:  | ---------: | --------: | ----:
 line transects | x | x | x | x
-point transets | x | | x | x
+point transects | x | | x | x
 interval (binned) data | x | | x | x
 continuous data | x | x | | x
 half-normal key | x | x | x | x
 hazard-rate key | x | x |  x | x
 uniform key | x | x | x | x
-Gamma key |  | x |  | x
+gamma key |  | x |  | x
 negative exponential key |  |  | x  |
 adjustment terms | x | x | | x
 AIC adjustment selection | x | x | 
