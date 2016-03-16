@@ -14,7 +14,7 @@ For advice about distance sampling analyses and survey methodology in general, t
 
  * [Feature comparison](wiki/Feature-Comparison) between `Distance` and other packages.
  * [Distance sampling resources](wiki/resources) - where else to find information.
- * [Optimisation Issues](wiki/OptimisationIssues) - tips on how to deal with optimisation issues in `Distance`.
+ * [Optimisation Issues](wiki/Optimisation-Issues) - tips on how to deal with optimisation issues in `Distance`.
  * [Using `dht` for abundance estimation](wiki/dht) inside and outside the `ds` function.
  * COMING SOON: [One-sided transects](wiki/OneSidedTransects) - how to deal with them in `Distance`.
 
