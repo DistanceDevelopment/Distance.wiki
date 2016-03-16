@@ -2,14 +2,14 @@
 
 Once a detection function has been fitted using the `ds` function in `Distance`, one can calculate abundance (and density, though I'll refer only to abundance here for brevity) for some area. Calculating the average probability of detection for each observation, one can use a Horvitz-Thompson estimator to calculate abundance.
 
-Abundance estimates can be calculated either as part of the same call as estimates the detection function (i.e. extra arguments `ds`) or using the `dht` function from `mrds`. Either way one must first create at least two, but maybe three `data.frame`s for region, observation and sample data. We'll begin by talking about these `data.frames` in the context of a simple example, before moving on to showing code for two methods for estimating abundace.
+Abundance estimates can be calculated either as part of the same call as estimates the detection function (i.e. extra arguments `ds`) or using the `dht` function from `mrds`. Either way one must first create at least two, but maybe three `data.frames` for region, observation and sample data. We'll begin by talking about these `data.frames` in the context of a simple example, before moving on to showing code for two methods for estimating abundace.
 
 Note that this page is about the technical details of computing abundance estimates and assumes that the survey has been set up correctly, in particular we are assuming that a (stratified) random sampling design has been used. See Buckland et al (2001) for more information on designing distance sampling surveys.
 
 
 ## A simple example
 
-To show how to take a survey design and put this into the appropriate format, here is a "toy" example. The below image shows a survey area "Region 1" with seven transects (labelled 1-7) and three observations (marked with an "X") on transect 2. (*This does **not** represent a regular distance sampling survey!*)
+To show how to take a survey design and put this into the appropriate format, here is a "toy" example. The below image shows a survey area "Region 1" with seven transects (labelled 1-7) and three observations (marked with an "X") on transect 2. (*This does __not__ represent a regular distance sampling survey!*)
 
 ![](dhtexample.png)
 
