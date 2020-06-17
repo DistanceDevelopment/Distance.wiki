@@ -17,7 +17,7 @@ The aim is for `Distance` to include most of the functionality of `mrds`. If the
 ## Other pages in this wiki
 
  * [Feature comparison](wiki/Feature-Comparison) between `Distance` and other packages.
- * [Distance sampling resources](wiki/resources) - where else to find information.
+ * Distance sampling resources - where else to find information *(to be constructed)*.
  * [Optimisation Issues](wiki/Optimisation-Issues) - tips on how to deal with optimisation issues in `Distance`.
  * [Using `dht` for abundance estimation](wiki/dht) inside and outside the `ds` function (see also `dht2` documentation)
 
